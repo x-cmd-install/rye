@@ -119,7 +119,7 @@
     - rye-bash-completion
   visiblename: rye
   version: 0.44.0
-  origversion: 0.44.0-1.6
+  origversion: 0.44.0-1.7
   status: newest
   summary: Hassle-free Python project manager in Rust
   licenses:
@@ -133,6 +133,18 @@
   version: 0.44.0
   origversion: null
   status: newest
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: rye-git
+  binname: rye-git
+  visiblename: rye-git
+  version: 0.44.0.r1.g62ec9ed
+  origversion: 0.44.0.r1.g62ec9ed-1
+  status: rolling
+  summary: An experimental package management solution for Python
+  maintainers:
+    - chocobo1@aur
   licenses:
     - MIT
 - repo: wakemeops
